@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": "guest_001",
+      "name": "游客",
+      "role": "guest",
+      "createdAt": "2024-01-10"
+    }
+  ]
+}
+

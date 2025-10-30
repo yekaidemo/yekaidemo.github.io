@@ -1,0 +1,57 @@
+{
+  "devices": [
+    {
+      "id": "device_003",
+      "deviceName": "温度传感器",
+      "deviceCode": "TD",
+      "deviceType": "温度监测",
+      "category": "sensor",
+      "description": "用于监测环境温度，支持高温报警",
+      "specifications": {
+        "range": "-40℃ ~ 125℃",
+        "accuracy": "±0.5℃",
+        "power": "3.3V"
+      }
+    },
+    {
+      "id": "device_004",
+      "deviceName": "感烟探测器",
+      "deviceCode": "SD",
+      "deviceType": "烟雾监测",
+      "category": "sensor",
+      "description": "光电式感烟探测器，用于早期火灾探测",
+      "specifications": {
+        "sensitivity": "0.1~0.3dB/m",
+        "responseTime": "< 10s",
+        "power": "24V DC"
+      }
+    },
+    {
+      "id": "device_005",
+      "deviceName": "声光报警器",
+      "deviceCode": "AL",
+      "deviceType": "报警设备",
+      "category": "actuator",
+      "description": "声光报警器，用于火灾警报提示",
+      "specifications": {
+        "volume": "≥90dB",
+        "lightColor": "Red",
+        "power": "24V DC"
+      }
+    },
+    {
+      "id": "device_010",
+      "deviceName": "智能摄像头",
+      "deviceCode": "CAM",
+      "deviceType": "视频监控",
+      "category": "camera",
+      "description": "支持AI识别的智能监控摄像头",
+      "specifications": {
+        "resolution": "1920x1080",
+        "fps": "30",
+        "lens": "2.8-12mm"
+      }
+    }
+  ]
+}
+

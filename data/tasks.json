@@ -1,0 +1,97 @@
+{
+  "tasks": [
+    {
+      "id": "task_001",
+      "name": "火灾探测器配置",
+      "description": "学习烟雾、温度、火焰等探测器的工作原理，掌握设备安装与配置方法",
+      "status": "published",
+      "mode": "基础模式",
+      "estimatedTime": 30,
+      "systemId": "system_002",
+      "systemName": "消防物联网",
+      "sceneImage": "assets/images/scenes/scene1.jpg",
+      "devices": [
+        {
+          "deviceId": "device_004",
+          "deviceName": "感烟探测器",
+          "deviceCode": "SD1",
+          "position": { "x": 150, "y": 200 },
+          "attributes": {
+            "sensitivity": "high",
+            "interval": 1,
+            "alarmMode": "immediate"
+          }
+        },
+        {
+          "deviceId": "device_003",
+          "deviceName": "温度传感器",
+          "deviceCode": "TD1",
+          "position": { "x": 450, "y": 200 },
+          "attributes": {
+            "threshold": 60,
+            "interval": 60,
+            "alarmType": "high"
+          }
+        }
+      ],
+      "taskContentPath": "data/content/task_001_content.md",
+      "codeTemplatePath": "data/content/task_001_template.py",
+      "createdAt": "2024-01-15",
+      "updatedAt": "2024-01-15"
+    },
+    {
+      "id": "task_002",
+      "name": "消防报警系统设置",
+      "description": "配置火灾自动报警系统，设置报警联动逻辑和通知机制",
+      "status": "published",
+      "mode": "基础模式",
+      "estimatedTime": 40,
+      "systemId": "system_002",
+      "systemName": "消防物联网",
+      "sceneImage": "assets/images/scenes/scene1.jpg",
+      "devices": [
+        {
+          "deviceId": "device_005",
+          "deviceName": "声光报警器",
+          "deviceCode": "AL1",
+          "position": { "x": 300, "y": 150 },
+          "attributes": {
+            "volume": 90,
+            "lightMode": "flash"
+          }
+        }
+      ],
+      "taskContentPath": "data/content/task_002_content.md",
+      "createdAt": "2024-01-15",
+      "updatedAt": "2024-01-15"
+    },
+    {
+      "id": "task_003",
+      "name": "视频监控系统配置",
+      "description": "配置智能视频监控系统，学习图像识别和报警触发机制",
+      "status": "published",
+      "mode": "进阶模式",
+      "estimatedTime": 50,
+      "systemId": "system_003",
+      "systemName": "安防物联网系统",
+      "sceneImage": "assets/images/scenes/scene2.jpg",
+      "devices": [
+        {
+          "deviceId": "device_010",
+          "deviceName": "智能摄像头",
+          "deviceCode": "CAM1",
+          "position": { "x": 200, "y": 100 },
+          "attributes": {
+            "resolution": "1080p",
+            "fps": 30,
+            "detectMode": "motion"
+          }
+        }
+      ],
+      "taskContentPath": "data/content/task_003_content.md",
+      "createdAt": "2024-01-16",
+      "updatedAt": "2024-01-16"
+    }
+  ]
+}
+

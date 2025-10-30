@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>工程物联网实训平台</title>
+    <meta name="description" content="工程物联网教学实训平台 - 学生端">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+    
+    <!-- External Libraries -->
+    <!-- Marked.js - Markdown渲染 -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    
+    <!-- Monaco Editor - 代码编辑器 -->
+    <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.45.0/min/vs/loader.js"></script>
+</head>
+<body>
+    <!-- SPA容器 -->
+    <div id="app">
+        <!-- 初始加载动画 -->
+        <div class="app-loading">
+            <div class="loading-spinner"></div>
+            <div class="loading-text">加载中...</div>
+        </div>
+    </div>
+    
+    <!-- Utility Scripts -->
+    <script src="assets/js/utils/ui.js"></script>
+    <script src="assets/js/utils/validator.js"></script>
+    <script src="assets/js/utils/code-runner.js"></script>
+    <script src="assets/js/utils/guide-overlay.js"></script>
+    
+    <!-- Core Scripts -->
+    <script src="assets/js/core/storage.js"></script>
+    <script src="assets/js/core/router.js"></script>
+    
+    <!-- Module Scripts -->
+    <script src="assets/js/modules/landing.js"></script>
+    <script nomodule src="assets/js/modules/experience-3d.js"></script>
+    <script src="assets/js/modules/experience.js"></script>
+    <script src="assets/js/modules/home.js"></script>
+    <script src="assets/js/modules/scene-select.js"></script>
+    <script src="assets/js/modules/level-select.js"></script>
+    <script src="assets/js/modules/task-intro.js"></script>
+    <script src="assets/js/modules/code-editor.js"></script>
+    <script src="assets/js/modules/assessment.js"></script>
+    <script src="assets/js/modules/submit.js"></script>
+    
+    <!-- App Initialization -->
+    <script src="assets/js/core/app.js"></script>
+</body>
+</html>
+

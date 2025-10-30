@@ -1,0 +1,37 @@
+{
+  "systems": [
+    {
+      "id": "system_002",
+      "name": "消防物联网系统",
+      "description": "火灾智能监测",
+      "status": "active",
+      "category": "safety",
+      "createdAt": "2024-01-10"
+    },
+    {
+      "id": "system_003",
+      "name": "安防物联网系统",
+      "description": "视频智能监控",
+      "status": "active",
+      "category": "security",
+      "createdAt": "2024-01-10"
+    },
+    {
+      "id": "system_004",
+      "name": "智能门禁系统",
+      "description": "出入联网管理",
+      "status": "active",
+      "category": "access",
+      "createdAt": "2024-01-10"
+    },
+    {
+      "id": "system_005",
+      "name": "楼宇物联网系统",
+      "description": "智能楼宇管理",
+      "status": "coming_soon",
+      "category": "building",
+      "createdAt": "2024-01-10"
+    }
+  ]
+}
+
